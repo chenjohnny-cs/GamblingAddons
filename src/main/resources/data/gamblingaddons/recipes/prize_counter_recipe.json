@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+      "!!!",
+      "# #",
+      "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:iron_ingot"
+    },
+    "!": {
+      "item": "minecraft:oak_planks"
+    }
+  },
+  "result": {
+    "item": "gamblingaddons:prize_counter"
+  },
+  "show-notification": true
+}

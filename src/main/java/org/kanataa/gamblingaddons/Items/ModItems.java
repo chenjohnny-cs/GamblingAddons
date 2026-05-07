@@ -1,0 +1,20 @@
+package org.kanataa.gamblingaddons.Items;
+
+import net.minecraft.world.item.Item;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.RegistryObject;
+import org.kanataa.gamblingaddons.GamblingAddons;
+import org.kanataa.gamblingaddons.Items.custom.PrizeTicketItem;
+
+public class ModItems {
+    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, GamblingAddons.MOD_ID);
+
+    public static final RegistryObject<Item> TIER1_LOOT_TICKET = ITEMS.register("t1lootticket",
+            () -> new PrizeTicketItem(new Item.Properties().durability(100)));
+
+    public static void register(IEventBus eventBus) {
+        ITEMS.register(eventBus);
+    }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "gamblingaddons:block/prize_counter"
+    }
+  }
+}
