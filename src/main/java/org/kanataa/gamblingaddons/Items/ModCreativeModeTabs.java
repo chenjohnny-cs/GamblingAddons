@@ -18,6 +18,13 @@ public class ModCreativeModeTabs {
             .title(Component.translatable("creativetab.gamblingaddonstab"))
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModItems.TIER1_LOOT_TICKET.get());
+
+                output.accept(ModItems.TIER1_CHIP.get());
+                output.accept(ModItems.TIER2_CHIP.get());
+                output.accept(ModItems.TIER3_CHIP.get());
+                output.accept(ModItems.TIER4_CHIP.get());
+                output.accept(ModItems.TIER5_CHIP.get());
+
                 output.accept(ModBlocks.PRIZE_COUNTER.get());
             })
             .build());

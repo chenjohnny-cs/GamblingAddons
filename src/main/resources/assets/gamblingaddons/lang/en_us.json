@@ -1,6 +1,11 @@
 {
   "item.gamblingaddons.t1lootticket": "Tier I Loot Ticket",
-  "item.gamblingaddons.t2lootticket": "Tier II Loot Ticket",
+
+  "item.gamblingaddons.tier1chip": "$1 Chip",
+  "item.gamblingaddons.tier2chip": "$5 Chip",
+  "item.gamblingaddons.tier3chip": "$10 Chip",
+  "item.gamblingaddons.tier4chip": "$25 Chip",
+  "item.gamblingaddons.tier5chip": "$100 Chip",
 
   "block.gamblingaddons.prize_counter": "Illustrious Prize Counter",
 
