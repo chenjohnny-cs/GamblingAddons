@@ -9,7 +9,6 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
 import org.kanataa.gamblingaddons.GamblingAddons;
 import org.kanataa.gamblingaddons.blocks.ModBlocks;
-
 public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, GamblingAddons.MOD_ID);
 
@@ -24,6 +23,7 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.TIER3_CHIP.get());
                 output.accept(ModItems.TIER4_CHIP.get());
                 output.accept(ModItems.TIER5_CHIP.get());
+                output.accept(ModItems.ROULETTE_TABLE.get());
 
                 output.accept(ModBlocks.PRIZE_COUNTER.get());
             })

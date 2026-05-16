@@ -4,10 +4,11 @@
   "item.gamblingaddons.tier1chip": "$1 Chip",
   "item.gamblingaddons.tier2chip": "$5 Chip",
   "item.gamblingaddons.tier3chip": "$10 Chip",
-  "item.gamblingaddons.tier4chip": "$25 Chip",
+  "item.gamblingaddons.tier4chip": "$50 Chip",
   "item.gamblingaddons.tier5chip": "$100 Chip",
 
   "block.gamblingaddons.prize_counter": "Illustrious Prize Counter",
+  "block.gamblingaddons.roulette_table": "Roulette Table",
 
   "creativetab.gamblingaddonstab": "Gambling Addons"
 }
